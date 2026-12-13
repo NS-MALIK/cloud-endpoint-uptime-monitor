@@ -1,5 +1,26 @@
 [
   {
+    "timestamp": "2026-12-13T01:25:52.952173Z",
+    "name": "GitHub Status Check",
+    "type": "http",
+    "status": "DOWN",
+    "details": "\ud83d\udea8 **Uptime Alert**: `GitHub Status Check` returned status code **404**! (Latency: 87.89ms)"
+  },
+  {
+    "timestamp": "2026-12-13T01:25:52.352596Z",
+    "name": "Simulated Server Outage (Should trigger DOWN Alert)",
+    "type": "http",
+    "status": "UP",
+    "details": "\u2705 Simulated Server Outage (Should trigger DOWN Alert) is UP. Status: 200 | Latency: 201.86ms"
+  },
+  {
+    "timestamp": "2026-12-13T01:25:52.026364Z",
+    "name": "Public API Status (Should be UP)",
+    "type": "http",
+    "status": "UP",
+    "details": "\u2705 Public API Status (Should be UP) is UP. Status: 200 | Latency: 198.77ms"
+  },
+  {
     "timestamp": "2026-12-12T09:14:07.224288Z",
     "name": "GitHub Status Check",
     "type": "http",
@@ -677,26 +698,5 @@
     "type": "http",
     "status": "DOWN",
     "details": "\ud83d\udea8 **Uptime Alert**: `GitHub Status Check` returned status code **404**! (Latency: 108.77ms)"
-  },
-  {
-    "timestamp": "2026-11-27T15:27:56.713562Z",
-    "name": "Simulated Server Outage (Should trigger DOWN Alert)",
-    "type": "http",
-    "status": "UP",
-    "details": "\u2705 Simulated Server Outage (Should trigger DOWN Alert) is UP. Status: 200 | Latency: 123.36ms"
-  },
-  {
-    "timestamp": "2026-11-27T15:27:56.511468Z",
-    "name": "Public API Status (Should be UP)",
-    "type": "http",
-    "status": "UP",
-    "details": "\u2705 Public API Status (Should be UP) is UP. Status: 200 | Latency: 115.48ms"
-  },
-  {
-    "timestamp": "2026-11-27T05:14:56.694353Z",
-    "name": "GitHub Status Check",
-    "type": "http",
-    "status": "DOWN",
-    "details": "\ud83d\udea8 **Uptime Alert**: `GitHub Status Check` returned status code **404**! (Latency: 74.82ms)"
   }
 ]
